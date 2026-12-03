@@ -77,7 +77,8 @@ else:
                 with st.spinner("Düşünüyor..."):
                     try:
                         # Geçmiş mesajları model için hazırlama
-                        chat = client.chats.create(model="gemini-2.5-flash")
+                        chat = client.chats.create(model="gemini-3.5-flash")
+
                         response = chat.send_message(user_input)
                         bot_yaniti = response.text
                         
